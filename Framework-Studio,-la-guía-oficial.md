@@ -1,5 +1,3 @@
-# Framework Studio, la guía oficial
-
 ### Intruducción a FStudio 
 - Introducción
 - Conceptos básicos
