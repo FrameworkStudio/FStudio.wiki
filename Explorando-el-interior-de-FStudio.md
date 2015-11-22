@@ -1,0 +1,3 @@
+La primera vez que se accede al código fuente de una aplicación realizada con **FStudio**, puede desanimar un poco a los aprendices. El código está dividido en muchos directorios y muchos scripts y los archivos son un conjunto de clases PHP, código HTML e incluso una mezcla de los dos. Además, existen referencias a clases que no se pueden encontrar dentro del directorio del proyecto y la anidación de directorios puede llegar a multiples niveles.
+
+Sin embargo, cuando comprendas las razones que están detrás de esta aparente complejidad, lo verás como algo completamente natural. En esta sección se explica con detalle toda esa estructura.
