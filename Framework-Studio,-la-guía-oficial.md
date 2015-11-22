@@ -1,5 +1,4 @@
 ### Intruducción a FStudio 
-- Introducción
 - Conceptos básicos
 
 ### Explorando el interior de FStudio
