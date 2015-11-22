@@ -5,5 +5,5 @@ Un framework simplifica el desarrollo de las aplicaciones, ya que automatiza muc
 **FStudio** es compatible con la mayoría de gestores de bases de datos, como MySQL, PostgreSQL, Oracle y SQL Server de Microsoft pues su compatibilidad radica en la [librería PDO]. Se puede ejecutar tanto en plataformas *nix (Unix, Linux, etc.) como en plataformas Windows.
 
 [patrón de arquitectura MVC]: <https://es.wikipedia.org/wiki/Modelo%E2%80%93vista%E2%80%93controlador>
-[los plugins]: <>
+[los plugins]: <#>
 [librería PDO]: <http://php.net/manual/es/book.pdo.php>
