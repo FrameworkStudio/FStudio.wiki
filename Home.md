@@ -20,7 +20,6 @@
 ### La vista
 - Plantillas
 - Accediendo a la configuración
-# Framework Studio, la guía oficial
 
 ### El modelo
 - Por qué usar una capa de abstracción
