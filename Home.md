@@ -1,9 +1,9 @@
 # Framework Studio, la guía oficial
 
-### [Intruducción a FStudio](https://github.com/FrameworkStudio/FStudio/wiki/Intruducci%C3%B3n-a-FStudio)
-- [Conceptos básicos](https://github.com/FrameworkStudio/FStudio/wiki/Conceptos-b%C3%A1sicos)
+### [Intruducción a FStudio](https://github.com/FrameworkStudio/FStudio/wiki/1.-Intruducci%C3%B3n-a-FStudio)
+- [Conceptos básicos](https://github.com/FrameworkStudio/FStudio/wiki/1.1-Conceptos-b%C3%A1sicos)
 
-### Explorando el interior de FStudio
+### [Explorando el interior de FStudio](https://github.com/FrameworkStudio/FStudio/wiki/2.-Explorando-el-interior-de-FStudio)
 - El patrón MVC
 - Organización del código
 
