@@ -5,7 +5,7 @@
 
 ### [Explorando el interior de FStudio](https://github.com/FrameworkStudio/FStudio/wiki/2.-Explorando-el-interior-de-FStudio)
 - [El patrón MVC](https://github.com/FrameworkStudio/FStudio/wiki/2.1-El-patr%C3%B3n-MVC)
-- Organización del código
+- [Organización del código](https://github.com/FrameworkStudio/FStudio/wiki/2.2-Organizaci%C3%B3n-del-c%C3%B3digo)
 
 ### Configurar FStudio
 - El sistema de configuración
