@@ -4,7 +4,7 @@
 - [Conceptos básicos](https://github.com/FrameworkStudio/FStudio/wiki/1.1-Conceptos-b%C3%A1sicos)
 
 ### [Explorando el interior de FStudio](https://github.com/FrameworkStudio/FStudio/wiki/2.-Explorando-el-interior-de-FStudio)
-- El patrón MVC
+- [El patrón MVC](https://github.com/FrameworkStudio/FStudio/wiki/2.1-El-patr%C3%B3n-MVC)
 - Organización del código
 
 ### Configurar FStudio
