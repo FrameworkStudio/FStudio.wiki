@@ -60,7 +60,7 @@ Un **ORM** consiste en una serie de objetos que permiten acceder a los datos y q
 
 Una de las ventajas de utilizar estas capas de abstracción de objetos/relacional es que evita utilizar una sintaxis específica de un sistema de bases de datos concreto. Esta capa transforma automáticamente las llamadas a los objetos en consultas SQL optimizadas para el sistema gestor de bases de datos que se está utilizando en cada momento.
 
-> Lamentablemente **FStudio** solo usa y aplica el concepto básico de **ORM** ya que este destruye la capidad de nuestros aprendices de aplicar sentencias SQL creadas por ellos mismos y una de las ideas principales es que se pueda practicar SQL también en los proyectos formativos.
+> Lamentablemente **FStudio** solo usa y aplica el concepto básico de **ORM** ya que este destruye la capidad a nuestros aprendices de aplicar sentencias SQL creadas por ellos mismos y una de las ideas principales es que se pueda practicar SQL también en los proyectos formativos.
 
 Este es un claro ejemplo de un método escrito en una clase que representa una tabla en **FStudio**
 
