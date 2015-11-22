@@ -1,1 +1,38 @@
-Welcome to the FStudio wiki!
+### [Intruducción a FStudio](https://github.com/FrameworkStudio/FStudio/wiki/Intruducci%C3%B3n-a-FStudio)
+- Conceptos básicos
+
+### Explorando el interior de FStudio
+- El patrón MVC
+- Organización del código
+
+### Configurar FStudio
+- El sistema de configuración
+- Extendiendo la configuración estándar
+
+### El controlador
+- El controlador frontal
+- El controlador de acciones
+- El controlador de una acción
+- Accediendo a una acción
+
+### La vista
+- Plantillas
+- Accediendo a la configuración
+# Framework Studio, la guía oficial
+
+### El modelo
+- Por qué usar una capa de abstracción
+- Qué es el mapeo de la base de datos
+- Las clases del modelo
+- Cómo hacer una petición (SELECT)
+- Cómo hacer un inserción de datos (INSERT)
+- Cómo hacer una actualización (UPDATE)
+- Cómo realizar un eliminado físico o lógico (DELETE)
+
+### Los plugins
+- Qué es un plugin
+- Cómo desarrollar un plugin
+- Cómo habilitar un plugin
+
+### Preguntas frecuentes (FAQ)
+- Cómo realizar un VirtualHost con apache
