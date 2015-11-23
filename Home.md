@@ -21,7 +21,7 @@
 - [Accediendo a la configuración del sistema](https://github.com/FrameworkStudio/FStudio/wiki/5.2-Accediendo-a-la-configuraci%C3%B3n-del-sistema)
 
 ### [El modelo](https://github.com/FrameworkStudio/FStudio/wiki/6.-El-modelo)
-- Por qué usar una capa de abstracción
+- [Por qué usar una capa de abstracción](https://github.com/FrameworkStudio/FStudio/wiki/6.1-Por-qu%C3%A9-usar-una-capa-de-abstracci%C3%B3n)
 - Qué es el mapeo de la base de datos
 - Las clases del modelo
 - Cómo hacer una petición (SELECT)
