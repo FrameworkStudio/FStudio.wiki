@@ -24,7 +24,7 @@
 - [Por qué usar una capa de abstracción](https://github.com/FrameworkStudio/FStudio/wiki/6.1-Por-qu%C3%A9-usar-una-capa-de-abstracci%C3%B3n)
 - [Qué es el mapeo de la base de datos](https://github.com/FrameworkStudio/FStudio/wiki/6.2-Qu%C3%A9-es-el-mapeo-de-la-base-de-datos)
 - [Las clases del modelo](https://github.com/FrameworkStudio/FStudio/wiki/6.3-Las-clases-del-modelo)
-- Cómo hacer una petición (SELECT)
+- [Cómo hacer una petición (SELECT)](https://github.com/FrameworkStudio/FStudio/wiki/6.4-C%C3%B3mo-hacer-una-petici%C3%B3n-%28SELECT%29)
 - Cómo hacer un inserción de datos (INSERT)
 - Cómo hacer una actualización (UPDATE)
 - Cómo realizar un eliminado físico o lógico (DELETE)
