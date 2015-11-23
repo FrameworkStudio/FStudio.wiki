@@ -16,7 +16,7 @@
 - [Las acciones](https://github.com/FrameworkStudio/FStudio/wiki/4.2-Las-acciones)
 - [Sintaxis alternativa para las clases de las acciones](https://github.com/FrameworkStudio/FStudio/wiki/4.3-Sintaxis-alternativa-para-las-clases-de-las-acciones)
 
-### La vista
+### [La vista](https://github.com/FrameworkStudio/FStudio/wiki/5.-La-vista)
 - Plantillas
 - Accediendo a la configuración
 
