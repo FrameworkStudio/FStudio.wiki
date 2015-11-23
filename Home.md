@@ -13,8 +13,8 @@
 
 ### [El controlador](https://github.com/FrameworkStudio/FStudio/wiki/4.-El-controlador)
 - [El controlador frontal](https://github.com/FrameworkStudio/FStudio/wiki/4.1-El-controlador-frontal)
-- [El controlador de acciones](https://github.com/FrameworkStudio/FStudio/wiki/4.2-El-controlador-de-acciones)
-- Sintaxis alternativa para las clases de las Acciones
+- [Las acciones](https://github.com/FrameworkStudio/FStudio/wiki/4.2-El-controlador-de-acciones)
+- Sintaxis alternativa para las clases de las acciones
 
 ### La vista
 - Plantillas
