@@ -12,7 +12,7 @@
 - [Extendiendo la configuración estándar](https://github.com/FrameworkStudio/FStudio/wiki/3.2-Extendiendo-la-configuraci%C3%B3n-est%C3%A1ndar)
 
 ### [El controlador](https://github.com/FrameworkStudio/FStudio/wiki/4.-El-controlador)
-- El controlador frontal
+- [El controlador frontal](https://github.com/FrameworkStudio/FStudio/wiki/4.1-El-controlador-frontal)
 - El controlador de acciones
 - El controlador de una acción
 - Accediendo a una acción
