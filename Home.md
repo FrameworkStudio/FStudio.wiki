@@ -8,7 +8,7 @@
 - [Organización del código](https://github.com/FrameworkStudio/FStudio/wiki/2.2-Organizaci%C3%B3n-del-c%C3%B3digo)
 
 ### [Configurar FStudio](https://github.com/FrameworkStudio/FStudio/wiki/3.-Configurar-FStudio)
-- El sistema de configuración
+- [El sistema de configuración](https://github.com/FrameworkStudio/FStudio/wiki/3.1-El-sistema-de-configuraci%C3%B3n)
 - Extendiendo la configuración estándar
 
 ### El controlador
