@@ -18,7 +18,7 @@
 
 ### [La vista](https://github.com/FrameworkStudio/FStudio/wiki/5.-La-vista)
 - [Plantillas](https://github.com/FrameworkStudio/FStudio/wiki/5.1-Plantillas)
-- Accediendo a la configuración del sistema
+- [Accediendo a la configuración del sistema](https://github.com/FrameworkStudio/FStudio/wiki/5.2-Accediendo-a-la-configuraci%C3%B3n-del-sistema)
 
 ### El modelo
 - Por qué usar una capa de abstracción
