@@ -9,7 +9,7 @@
 
 ### [Configurar FStudio](https://github.com/FrameworkStudio/FStudio/wiki/3.-Configurar-FStudio)
 - [El sistema de configuración](https://github.com/FrameworkStudio/FStudio/wiki/3.1-El-sistema-de-configuraci%C3%B3n)
-- Extendiendo la configuración estándar
+- [Extendiendo la configuración estándar](https://github.com/FrameworkStudio/FStudio/wiki/3.2-Extendiendo-la-configuraci%C3%B3n-est%C3%A1ndar)
 
 ### El controlador
 - El controlador frontal
