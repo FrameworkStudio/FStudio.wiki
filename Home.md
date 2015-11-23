@@ -17,8 +17,8 @@
 - [Sintaxis alternativa para las clases de las acciones](https://github.com/FrameworkStudio/FStudio/wiki/4.3-Sintaxis-alternativa-para-las-clases-de-las-acciones)
 
 ### [La vista](https://github.com/FrameworkStudio/FStudio/wiki/5.-La-vista)
-- Plantillas
-- Accediendo a la configuración
+- [Plantillas](https://github.com/FrameworkStudio/FStudio/wiki/5.1-Plantillas)
+- Accediendo a la configuración del sistema
 
 ### El modelo
 - Por qué usar una capa de abstracción
