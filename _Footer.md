@@ -1,1 +1,1 @@
-Footer de ejemplo
+Si deseas hacer el **reporte de un error (bug)** sobre el código, documentación y/o demás, te invitamos a pasar por la siguiente sección https://github.com/FrameworkStudio/FStudio/issues
