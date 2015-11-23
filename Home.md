@@ -20,7 +20,7 @@
 - [Plantillas](https://github.com/FrameworkStudio/FStudio/wiki/5.1-Plantillas)
 - [Accediendo a la configuración del sistema](https://github.com/FrameworkStudio/FStudio/wiki/5.2-Accediendo-a-la-configuraci%C3%B3n-del-sistema)
 
-### El modelo
+### [El modelo](https://github.com/FrameworkStudio/FStudio/wiki/6.-El-modelo)
 - Por qué usar una capa de abstracción
 - Qué es el mapeo de la base de datos
 - Las clases del modelo
