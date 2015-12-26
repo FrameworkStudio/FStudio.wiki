@@ -26,9 +26,9 @@
 - [Qué es el mapeo de la base de datos](https://github.com/FrameworkStudio/FStudio/wiki/6.2-Qu%C3%A9-es-el-mapeo-de-la-base-de-datos)
 - [Las clases del modelo](https://github.com/FrameworkStudio/FStudio/wiki/6.3-Las-clases-del-modelo)
 
-### Los plugins
-- Cómo desarrollar un plugin
-- Cómo habilitar un plugin
+### [Los plugins](https://github.com/FrameworkStudio/FStudio/wiki/7.-Los-plugins)
+- [Cómo habilitar un plugin](https://github.com/FrameworkStudio/FStudio/wiki/7.1-C%C3%B3mo-habilitar-un-plugin)
+- [Cómo desarrollar un plugin](https://github.com/FrameworkStudio/FStudio/wiki/7.2-C%C3%B3mo-desarrollar-un-plugin)
 
 ### Las tareas
 - Lista de tareas predeterminadas
