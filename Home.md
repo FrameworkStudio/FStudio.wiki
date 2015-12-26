@@ -15,6 +15,7 @@
 - [El controlador frontal](https://github.com/FrameworkStudio/FStudio/wiki/4.1-El-controlador-frontal)
 - [Las acciones](https://github.com/FrameworkStudio/FStudio/wiki/4.2-Las-acciones)
 - [Sintaxis alternativa para las clases de las acciones](https://github.com/FrameworkStudio/FStudio/wiki/4.3-Sintaxis-alternativa-para-las-clases-de-las-acciones)
+- [Los controladores a partir de la versión 1.0.2](https://github.com/FrameworkStudio/FStudio/wiki/4.4-Los-controladores-a-partir-de-la-versi%C3%B3n-1.0.2)
 
 ### [La vista](https://github.com/FrameworkStudio/FStudio/wiki/5.-La-vista)
 - [Plantillas](https://github.com/FrameworkStudio/FStudio/wiki/5.1-Plantillas)
