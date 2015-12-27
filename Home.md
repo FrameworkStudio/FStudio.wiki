@@ -31,10 +31,10 @@
 - [Cómo desarrollar un plugin](https://github.com/FrameworkStudio/FStudio/wiki/7.2-C%C3%B3mo-desarrollar-un-plugin)
 
 ### [Las tareas](https://github.com/FrameworkStudio/FStudio/wiki/8.-Las-tareas)
-- [Lista de tareas predeterminadas](https://github.com/FrameworkStudio/FStudio/wiki/8.1-Listado-de-tareas-disponibles)
+- [Lista de tareas disponibles](https://github.com/FrameworkStudio/FStudio/wiki/8.1-Listado-de-tareas-disponibles)
 
 ### Video tutoriales
-- Descargar y configurar un proyecto
+- Descargar FStudio y configurar un proyecto
 - Mi primer controlador junto a mi primera vista
 - Cómo acceder a la base de datos y manipular los registros
 - Proyecto completo de agenda telefónica
