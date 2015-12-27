@@ -30,8 +30,8 @@
 - [Cómo habilitar un plugin](https://github.com/FrameworkStudio/FStudio/wiki/7.1-C%C3%B3mo-habilitar-un-plugin)
 - [Cómo desarrollar un plugin](https://github.com/FrameworkStudio/FStudio/wiki/7.2-C%C3%B3mo-desarrollar-un-plugin)
 
-### Las tareas
-- Lista de tareas predeterminadas
+### [Las tareas](https://github.com/FrameworkStudio/FStudio/wiki/8.-Las-tareas)
+- [Lista de tareas predeterminadas](https://github.com/FrameworkStudio/FStudio/wiki/8.1-Listado-de-tareas-disponibles)
 
 ### Video tutoriales
 - Descargar y configurar un proyecto
